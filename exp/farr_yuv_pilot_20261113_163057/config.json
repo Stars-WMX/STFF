@@ -1,0 +1,21 @@
+{
+  "data_root": "D:\\hoc tap\\Lab\\Project\\STFF-main",
+  "checkpoint": "D:\\hoc tap\\Lab\\Project\\STFF-main\\STFF-main\\exp\\STFF_QP37_CVQE_Loss_7_600000.pth",
+  "train": [
+    "waterfall_352x288_260.yuv",
+    "hallmonitor_352x288_300.yuv",
+    "videoSRC001_640x360_150.yuv",
+    "videoSRC009_640x360_150.yuv",
+    "11skateboarding-10_1920x1080_87.yuv"
+  ],
+  "validation": [
+    "paris_352x288_1065.yuv"
+  ],
+  "steps": 30,
+  "clip": 3,
+  "crop": 64,
+  "learning_rate": 0.0001,
+  "seed": 2026,
+  "validation_samples": 8,
+  "notes": "Experimental patch/crop pilot; not a full-video PSNR benchmark. No new LMDB/MP4."
+}

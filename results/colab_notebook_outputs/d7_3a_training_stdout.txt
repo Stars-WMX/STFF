@@ -1,0 +1,299 @@
+FRESH RUN
+Train rows=6057, videos=25, val frames=1255, params=74593, input=84, ROI=64
+MOC3 pooled-SSE | video | frames | baseline | CNN | delta dB
+LDVv2_valid_001                               64 37.38256170 37.38256170 +0.00000000
+LDVv2_valid_010                               64 36.46707851 36.46707851 +0.00000000
+LDVv2_valid_014                               64 31.82481736 31.82481736 +0.00000000
+paris_352x288_1065                          1063 30.21681484 30.21681484 +0.00000000
+_all_frames                                 1255 31.73606783 31.73606783 +0.00000000
+step=0 loss=None
+CHECKPOINT SAVED: /content/drive/MyDrive/Lab/STFF_Cloud_Backup/cloud_runs/d7_3a_main32_lr3e5_10k_seed42/step_000000.pt | sha256 verified
+step=50 loss=0.0007068777922540903
+step=100 loss=0.0003752782940864563
+step=150 loss=0.0004681998980231583
+step=200 loss=0.0005640538292936981
+step=250 loss=0.0004475672612898052
+MOC3 pooled-SSE | video | frames | baseline | CNN | delta dB
+LDVv2_valid_001                               64 37.38256170 37.38303491 +0.00047321
+LDVv2_valid_010                               64 36.46707851 36.47157249 +0.00449398
+LDVv2_valid_014                               64 31.82481736 31.82453161 -0.00028574
+paris_352x288_1065                          1063 30.21681484 30.21767556 +0.00086072
+_all_frames                                 1255 31.73606783 31.73692643 +0.00085860
+step=300 loss=0.0005603681784123182
+CHECKPOINT SAVED: /content/drive/MyDrive/Lab/STFF_Cloud_Backup/cloud_runs/d7_3a_main32_lr3e5_10k_seed42/step_000300.pt | sha256 verified
+step=350 loss=0.0004571635799948126
+step=400 loss=0.0003453318786341697
+step=450 loss=0.0007341007585637271
+step=500 loss=0.0009949157247319818
+CHECKPOINT SAVED: /content/drive/MyDrive/Lab/STFF_Cloud_Backup/cloud_runs/d7_3a_main32_lr3e5_10k_seed42/step_000500.pt | sha256 verified
+step=550 loss=0.0008368805865757167
+step=600 loss=0.0006102172192186117
+step=650 loss=0.0008666610810905695
+step=700 loss=0.0002570761425886303
+step=750 loss=0.0008674011332914233
+step=800 loss=0.0002909075701609254
+step=850 loss=0.0006588776013813913
+step=900 loss=0.00036259135231375694
+step=950 loss=0.00022202785476110876
+MOC3 pooled-SSE | video | frames | baseline | CNN | delta dB
+LDVv2_valid_001                               64 37.38256170 37.37985534 -0.00270636
+LDVv2_valid_010                               64 36.46707851 36.46908164 +0.00200313
+LDVv2_valid_014                               64 31.82481736 31.82639756 +0.00158020
+paris_352x288_1065                          1063 30.21681484 30.21945364 +0.00263880
+_all_frames                                 1255 31.73606783 31.73827858 +0.00221075
+step=1000 loss=0.00040837645065039396
+CHECKPOINT SAVED: /content/drive/MyDrive/Lab/STFF_Cloud_Backup/cloud_runs/d7_3a_main32_lr3e5_10k_seed42/step_001000.pt | sha256 verified
+step=1050 loss=0.0002376846387051046
+step=1100 loss=0.0004421821213327348
+step=1150 loss=0.0003258376964367926
+step=1200 loss=0.0005486624431796372
+step=1250 loss=0.00042380375089123845
+step=1300 loss=0.00044265310862101614
+step=1350 loss=0.0005530136404559016
+step=1400 loss=0.0004938608035445213
+step=1450 loss=0.0005718509783037007
+step=1500 loss=0.0005624108598567545
+CHECKPOINT SAVED: /content/drive/MyDrive/Lab/STFF_Cloud_Backup/cloud_runs/d7_3a_main32_lr3e5_10k_seed42/step_001500.pt | sha256 verified
+step=1550 loss=0.0004768968792632222
+step=1600 loss=0.0003263670369051397
+step=1650 loss=0.0005584132159128785
+step=1700 loss=0.0002870380412787199
+step=1750 loss=0.0004147969011683017
+step=1800 loss=0.0005057090311311185
+step=1850 loss=0.0011023207334801555
+step=1900 loss=0.00042254436993971467
+step=1950 loss=0.00016086766845546663
+MOC3 pooled-SSE | video | frames | baseline | CNN | delta dB
+LDVv2_valid_001                               64 37.38256170 37.38336537 +0.00080367
+LDVv2_valid_010                               64 36.46707851 36.46915339 +0.00207487
+LDVv2_valid_014                               64 31.82481736 31.82606747 +0.00125011
+paris_352x288_1065                          1063 30.21681484 30.21710554 +0.00029070
+_all_frames                                 1255 31.73606783 31.73661661 +0.00054878
+step=2000 loss=0.00047900539357215166
+CHECKPOINT SAVED: /content/drive/MyDrive/Lab/STFF_Cloud_Backup/cloud_runs/d7_3a_main32_lr3e5_10k_seed42/step_002000.pt | sha256 verified
+step=2050 loss=0.00038374841096810997
+step=2100 loss=0.0005551681970246136
+step=2150 loss=0.0006567241507582366
+step=2200 loss=0.0005610976368188858
+step=2250 loss=0.0001846453087637201
+step=2300 loss=0.0003928570949938148
+step=2350 loss=0.0006330973701551557
+step=2400 loss=0.0003834957315120846
+step=2450 loss=0.00016941758804023266
+step=2500 loss=0.0010351252276450396
+CHECKPOINT SAVED: /content/drive/MyDrive/Lab/STFF_Cloud_Backup/cloud_runs/d7_3a_main32_lr3e5_10k_seed42/step_002500.pt | sha256 verified
+step=2550 loss=0.0004846290685236454
+step=2600 loss=0.00038200788549147546
+step=2650 loss=0.0006522875046357512
+step=2700 loss=0.0005317487521097064
+step=2750 loss=0.0005711468984372914
+step=2800 loss=0.0002771451836451888
+step=2850 loss=0.0004789364174939692
+step=2900 loss=0.00026479148073121905
+step=2950 loss=0.0002847622672561556
+MOC3 pooled-SSE | video | frames | baseline | CNN | delta dB
+LDVv2_valid_001                               64 37.38256170 37.38319125 +0.00062955
+LDVv2_valid_010                               64 36.46707851 36.47392758 +0.00684907
+LDVv2_valid_014                               64 31.82481736 31.82617606 +0.00135870
+paris_352x288_1065                          1063 30.21681484 30.21690550 +0.00009066
+_all_frames                                 1255 31.73606783 31.73671944 +0.00065161
+step=3000 loss=0.0005468045710586011
+CHECKPOINT SAVED: /content/drive/MyDrive/Lab/STFF_Cloud_Backup/cloud_runs/d7_3a_main32_lr3e5_10k_seed42/step_003000.pt | sha256 verified
+step=3050 loss=0.0003548423992469907
+step=3100 loss=0.000600863597355783
+step=3150 loss=0.000636557349935174
+step=3200 loss=0.0005650144885294139
+step=3250 loss=0.000430856307502836
+step=3300 loss=0.000269652548013255
+step=3350 loss=0.0004924128879792988
+step=3400 loss=0.0003117626183666289
+step=3450 loss=0.0004159094823990017
+step=3500 loss=0.0004923646338284016
+CHECKPOINT SAVED: /content/drive/MyDrive/Lab/STFF_Cloud_Backup/cloud_runs/d7_3a_main32_lr3e5_10k_seed42/step_003500.pt | sha256 verified
+step=3550 loss=0.000603348424192518
+step=3600 loss=0.0007699389243498445
+step=3650 loss=0.0003433333768043667
+step=3700 loss=0.0002951631904579699
+step=3750 loss=0.0007345233461819589
+step=3800 loss=0.0005041827680543065
+step=3850 loss=0.000582909444347024
+step=3900 loss=0.00043849804205819964
+step=3950 loss=0.000515874766279012
+MOC3 pooled-SSE | video | frames | baseline | CNN | delta dB
+LDVv2_valid_001                               64 37.38256170 37.37803736 -0.00452434
+LDVv2_valid_010                               64 36.46707851 36.46515157 -0.00192694
+LDVv2_valid_014                               64 31.82481736 31.82800600 +0.00318864
+paris_352x288_1065                          1063 30.21681484 30.21404441 -0.00277043
+_all_frames                                 1255 31.73606783 31.73415480 -0.00191303
+step=4000 loss=0.0003444416797719896
+CHECKPOINT SAVED: /content/drive/MyDrive/Lab/STFF_Cloud_Backup/cloud_runs/d7_3a_main32_lr3e5_10k_seed42/step_004000.pt | sha256 verified
+step=4050 loss=0.0003593526780605316
+step=4100 loss=0.00043603748781606555
+step=4150 loss=0.0006923812325112522
+step=4200 loss=0.0005339157651178539
+step=4250 loss=0.0004410116234794259
+step=4300 loss=0.0006416349206119776
+step=4350 loss=0.0006137770833447576
+step=4400 loss=0.0005782929947599769
+step=4450 loss=0.00019628246081992984
+step=4500 loss=0.0001263021258637309
+CHECKPOINT SAVED: /content/drive/MyDrive/Lab/STFF_Cloud_Backup/cloud_runs/d7_3a_main32_lr3e5_10k_seed42/step_004500.pt | sha256 verified
+step=4550 loss=0.0005119830602779984
+step=4600 loss=0.00034844211768358946
+step=4650 loss=0.00037310877814888954
+step=4700 loss=0.00044598261592909694
+step=4750 loss=0.0006672168965451419
+step=4800 loss=0.0007958476198837161
+step=4850 loss=0.00025489783729426563
+step=4900 loss=0.00025275468942709267
+step=4950 loss=0.00031490600667893887
+MOC3 pooled-SSE | video | frames | baseline | CNN | delta dB
+LDVv2_valid_001                               64 37.38256170 37.38305201 +0.00049031
+LDVv2_valid_010                               64 36.46707851 36.47330462 +0.00622611
+LDVv2_valid_014                               64 31.82481736 31.82604345 +0.00122609
+paris_352x288_1065                          1063 30.21681484 30.21389717 -0.00291767
+_all_frames                                 1255 31.73606783 31.73439099 -0.00167684
+step=5000 loss=0.00028419343288987875
+CHECKPOINT SAVED: /content/drive/MyDrive/Lab/STFF_Cloud_Backup/cloud_runs/d7_3a_main32_lr3e5_10k_seed42/step_005000.pt | sha256 verified
+step=5050 loss=0.00038509632577188313
+step=5100 loss=0.0005390369333326817
+step=5150 loss=0.00032918938086368144
+step=5200 loss=0.0002798000641632825
+step=5250 loss=0.0003686602576635778
+step=5300 loss=0.00046600340283475816
+step=5350 loss=0.0003811479837168008
+step=5400 loss=0.0004922989755868912
+step=5450 loss=0.0001473260490456596
+step=5500 loss=0.00042874616337940097
+CHECKPOINT SAVED: /content/drive/MyDrive/Lab/STFF_Cloud_Backup/cloud_runs/d7_3a_main32_lr3e5_10k_seed42/step_005500.pt | sha256 verified
+step=5550 loss=0.0005244482308626175
+step=5600 loss=0.00042093265801668167
+step=5650 loss=0.00027079848223365843
+step=5700 loss=0.0009473701938986778
+step=5750 loss=0.0003786481684073806
+step=5800 loss=0.0006198081537149847
+step=5850 loss=0.0008011737954802811
+step=5900 loss=0.0002516761014703661
+step=5950 loss=0.0003800221311394125
+MOC3 pooled-SSE | video | frames | baseline | CNN | delta dB
+LDVv2_valid_001                               64 37.38256170 37.37778285 -0.00477885
+LDVv2_valid_010                               64 36.46707851 36.46905323 +0.00197472
+LDVv2_valid_014                               64 31.82481736 31.82725762 +0.00244026
+paris_352x288_1065                          1063 30.21681484 30.20881563 -0.00799921
+_all_frames                                 1255 31.73606783 31.73028520 -0.00578263
+step=6000 loss=0.0005390059668570757
+CHECKPOINT SAVED: /content/drive/MyDrive/Lab/STFF_Cloud_Backup/cloud_runs/d7_3a_main32_lr3e5_10k_seed42/step_006000.pt | sha256 verified
+step=6050 loss=0.00048019265523180366
+step=6100 loss=0.00039392741746269166
+step=6150 loss=0.0007387393852695823
+step=6200 loss=0.0007499093189835548
+step=6250 loss=0.00035597936948761344
+step=6300 loss=0.0005667367368005216
+step=6350 loss=0.0004764472832903266
+step=6400 loss=0.0002646196517162025
+step=6450 loss=0.00042330133146606386
+step=6500 loss=0.00042909709736704826
+CHECKPOINT SAVED: /content/drive/MyDrive/Lab/STFF_Cloud_Backup/cloud_runs/d7_3a_main32_lr3e5_10k_seed42/step_006500.pt | sha256 verified
+step=6550 loss=0.0011473679915070534
+step=6600 loss=0.00041973672341555357
+step=6650 loss=0.00017224199837073684
+step=6700 loss=0.0002969318884424865
+step=6750 loss=0.0003706721472553909
+step=6800 loss=0.0003275017370469868
+step=6850 loss=0.0007036535535007715
+step=6900 loss=0.0005161494482308626
+step=6950 loss=0.0005215377314016223
+MOC3 pooled-SSE | video | frames | baseline | CNN | delta dB
+LDVv2_valid_001                               64 37.38256170 37.37841475 -0.00414695
+LDVv2_valid_010                               64 36.46707851 36.47211830 +0.00503979
+LDVv2_valid_014                               64 31.82481736 31.82742958 +0.00261222
+paris_352x288_1065                          1063 30.21681484 30.21153804 -0.00527680
+_all_frames                                 1255 31.73606783 31.73255137 -0.00351646
+step=7000 loss=0.0003309006569907069
+CHECKPOINT SAVED: /content/drive/MyDrive/Lab/STFF_Cloud_Backup/cloud_runs/d7_3a_main32_lr3e5_10k_seed42/step_007000.pt | sha256 verified
+step=7050 loss=0.0005094698281027377
+step=7100 loss=0.0005169364158064127
+step=7150 loss=9.711894381325692e-05
+step=7200 loss=0.0004210151091683656
+step=7250 loss=0.00020600619609467685
+step=7300 loss=0.0004872781864833087
+step=7350 loss=0.00034608010901138186
+step=7400 loss=0.0002260459295939654
+step=7450 loss=0.0005935142980888486
+step=7500 loss=0.0005657872534357011
+CHECKPOINT SAVED: /content/drive/MyDrive/Lab/STFF_Cloud_Backup/cloud_runs/d7_3a_main32_lr3e5_10k_seed42/step_007500.pt | sha256 verified
+step=7550 loss=0.00044170377077534795
+step=7600 loss=0.00035579915856942534
+step=7650 loss=0.00034301273990422487
+step=7700 loss=0.0004090771544724703
+step=7750 loss=0.00042761059012264013
+step=7800 loss=0.00043106256634928286
+step=7850 loss=0.0002757635375019163
+step=7900 loss=0.0005374717293307185
+step=7950 loss=0.0004649717884603888
+MOC3 pooled-SSE | video | frames | baseline | CNN | delta dB
+LDVv2_valid_001                               64 37.38256170 37.37618612 -0.00637559
+LDVv2_valid_010                               64 36.46707851 36.47162318 +0.00454467
+LDVv2_valid_014                               64 31.82481736 31.82314830 -0.00166905
+paris_352x288_1065                          1063 30.21681484 30.20659255 -0.01022229
+_all_frames                                 1255 31.73606783 31.72805376 -0.00801407
+step=8000 loss=0.0002949924673885107
+CHECKPOINT SAVED: /content/drive/MyDrive/Lab/STFF_Cloud_Backup/cloud_runs/d7_3a_main32_lr3e5_10k_seed42/step_008000.pt | sha256 verified
+step=8050 loss=0.0003272522590123117
+step=8100 loss=0.0006845805328339338
+step=8150 loss=0.0005474796635098755
+step=8200 loss=0.00047633121721446514
+step=8250 loss=0.0005686737131327391
+step=8300 loss=0.000569696887396276
+step=8350 loss=0.00047052412992343307
+step=8400 loss=0.00032438908237963915
+step=8450 loss=0.00039355939952656627
+step=8500 loss=0.0008945572772063315
+CHECKPOINT SAVED: /content/drive/MyDrive/Lab/STFF_Cloud_Backup/cloud_runs/d7_3a_main32_lr3e5_10k_seed42/step_008500.pt | sha256 verified
+step=8550 loss=0.0004441519267857075
+step=8600 loss=0.0004494876484386623
+step=8650 loss=0.00030726357363164425
+step=8700 loss=0.0007688763434998691
+step=8750 loss=0.0004028298717457801
+step=8800 loss=0.00035936752101406455
+step=8850 loss=0.0011880772653967142
+step=8900 loss=0.0009174661827273667
+step=8950 loss=0.00020592447253875434
+MOC3 pooled-SSE | video | frames | baseline | CNN | delta dB
+LDVv2_valid_001                               64 37.38256170 37.37497631 -0.00758539
+LDVv2_valid_010                               64 36.46707851 36.47208907 +0.00501056
+LDVv2_valid_014                               64 31.82481736 31.82643139 +0.00161404
+paris_352x288_1065                          1063 30.21681484 30.20842972 -0.00838512
+_all_frames                                 1255 31.73606783 31.72990183 -0.00616600
+step=9000 loss=0.00017143922741524875
+CHECKPOINT SAVED: /content/drive/MyDrive/Lab/STFF_Cloud_Backup/cloud_runs/d7_3a_main32_lr3e5_10k_seed42/step_009000.pt | sha256 verified
+step=9050 loss=0.0006713163456879556
+step=9100 loss=0.0004149692540522665
+step=9150 loss=0.00015438435366377234
+step=9200 loss=0.0002735040907282382
+step=9250 loss=0.0012597952736541629
+step=9300 loss=0.00012226830585859716
+step=9350 loss=0.00045316608157008886
+step=9400 loss=0.000538294087164104
+step=9450 loss=0.00016569677973166108
+step=9500 loss=0.0006461971788667142
+CHECKPOINT SAVED: /content/drive/MyDrive/Lab/STFF_Cloud_Backup/cloud_runs/d7_3a_main32_lr3e5_10k_seed42/step_009500.pt | sha256 verified
+step=9550 loss=0.00017064815619960427
+step=9600 loss=0.00027576778666116297
+step=9650 loss=0.00023871572921052575
+step=9700 loss=0.0005136218969710171
+step=9750 loss=0.00047645901213400066
+step=9800 loss=0.0006114878924563527
+step=9850 loss=0.0004888495896011591
+step=9900 loss=0.0005451638135127723
+step=9950 loss=0.00026630499633029103
+MOC3 pooled-SSE | video | frames | baseline | CNN | delta dB
+LDVv2_valid_001                               64 37.38256170 37.36814632 -0.01441538
+LDVv2_valid_010                               64 36.46707851 36.46796882 +0.00089031
+LDVv2_valid_014                               64 31.82481736 31.82877769 +0.00396034
+paris_352x288_1065                          1063 30.21681484 30.20574978 -0.01106506
+_all_frames                                 1255 31.73606783 31.72771490 -0.00835293
+step=10000 loss=0.0003115111612714827
+CHECKPOINT SAVED: /content/drive/MyDrive/Lab/STFF_Cloud_Backup/cloud_runs/d7_3a_main32_lr3e5_10k_seed42/step_010000.pt | sha256 verified
+RUN COMPLETE: step=10000, best_step=1000
+Wall seconds: 543.48

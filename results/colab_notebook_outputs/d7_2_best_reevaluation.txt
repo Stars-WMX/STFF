@@ -1,0 +1,8 @@
+MOC3 pooled-SSE | video | frames | baseline | CNN | delta dB
+LDVv2_valid_001                               64 37.38256170 37.38165852 -0.00090318
+LDVv2_valid_010                               64 36.46707851 36.46881979 +0.00174128
+LDVv2_valid_014                               64 31.82481736 31.82549944 +0.00068208
+paris_352x288_1065                          1063 30.21681484 30.21732237 +0.00050754
+_all_frames                                 1255 31.73606783 31.73660244 +0.00053461
+Wall seconds: 50.41
+Saved: /content/drive/MyDrive/Lab/STFF_Cloud_Backup/cloud_runs/d7_2_main64_10k_seed42/reeval_20261204_165657_692101

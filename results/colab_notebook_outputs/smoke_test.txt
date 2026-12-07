@@ -1,0 +1,4 @@
+D7 SMOKE PASS: channels=32, params=74593, halo=10, identity/ROI/tile/gradient
+D7 SMOKE PASS: channels=64, params=296641, halo=10, identity/ROI/tile/gradient
+Wall seconds: 13.52
+D7 ENVIRONMENT READY

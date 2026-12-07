@@ -1,0 +1,24 @@
+{
+  "paris_352x288_1065": {
+    "n_frames": 32,
+    "baseline_psnr_y": 30.216543087816035,
+    "cnn_psnr_y": 30.216508852475084,
+    "delta_psnr_y": -3.423534095148284e-05,
+    "positive_frames": 15,
+    "negative_frames": 17,
+    "mean_cnn_ms_frame": 13.63031874996068,
+    "mean_frame_psnr_baseline": 30.22679332720614,
+    "mean_frame_psnr_cnn": 30.22673306336045
+  },
+  "_all_frames": {
+    "n_frames": 32,
+    "baseline_psnr_y": 30.216543087816035,
+    "cnn_psnr_y": 30.216508852475084,
+    "delta_psnr_y": -3.423534095148284e-05,
+    "positive_frames": 15,
+    "negative_frames": 17,
+    "mean_cnn_ms_frame": 13.63031874996068,
+    "mean_frame_psnr_baseline": 30.22679332720614,
+    "mean_frame_psnr_cnn": 30.22673306336045
+  }
+}

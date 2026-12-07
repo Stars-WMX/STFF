@@ -1,0 +1,38 @@
+{
+  "checkpoints": {
+    "region300_20261120_184033": {
+      "path": "D:\\hoc tap\\Lab\\Project\\STFF-main\\STFF-main\\exp\\v2_20261120_130356\\region300_20261120_184033\\best.pth",
+      "step": 50,
+      "sha256": "5577f0bbf2a40ab8ad1a1ac9640f575607c79db7d32ad94a4f11333b1d45e429"
+    },
+    "block32_20261120_225654_530764": {
+      "path": "D:\\hoc tap\\Lab\\Project\\STFF-main\\STFF-main\\exp\\v2_20261120_130356\\block32_20261120_225654_530764\\best.pth",
+      "step": 50,
+      "sha256": "cdf41bdcdc75cffdb1551ea564c410b1b22023e92668eab6f9d5199bc01b64c3"
+    }
+  },
+  "sources": {
+    "csv": "D:\\hoc tap\\Lab\\Project\\STFF-main\\STFF-main\\FARR_v2_pilot_paths.csv",
+    "base": "D:\\hoc tap\\Lab\\Project\\STFF-main\\STFF-main\\exp\\STFF_QP37_CVQE_Loss_7_600000.pth",
+    "a2": "D:\\hoc tap\\Lab\\Project\\STFF-main\\STFF-main\\exp\\farr_yuv_pilot_20261113_163633\\correction_step_0250.pth"
+  },
+  "source_sha256": {
+    "base": "3115ce68778ab8bef07b6b6851d7139a18b9378df4c10adc8d503cf490166bfe",
+    "a2": "46874393e0743d27b8bd86f4152438df32bd97d4ec6b5ea5d09187343eb5b762"
+  },
+  "pilot_csv_sha256": "32d45f893f77b0084026ef9eb99d7a20819aea66880ea014d8cec7afe8d34137",
+  "sequence": "18ANIMALS-12_1920x1080_168",
+  "role": "additional development evaluation",
+  "gt": "D:\\hoc tap\\Lab\\Project\\STFF-main\\train\\18ANIMALS-12_1920x1080_168.yuv",
+  "lq": "D:\\hoc tap\\Lab\\Project\\STFF-main\\qp37\\train\\18ANIMALS-12_1920x1080_168_qp37.yuv",
+  "gt_sha256": "943e0017cded120fc11ad9d7d3048cd481a255a95a06dc9fe3010234007cf349",
+  "lq_sha256": "ec3452becd3715bdccfd8f7b3db731b60328965688e07c5a83c98b446657f699",
+  "core": 192,
+  "halo": 32,
+  "edge_padding": "replicate bottom/right to multiple of 32",
+  "frame_ids_zero_based": [
+    1
+  ],
+  "torch_version": "2.14.1+cu126",
+  "gpu": "NVIDIA GeForce RTX 2050"
+}

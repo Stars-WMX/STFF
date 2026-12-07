@@ -1,0 +1,11 @@
+E0.4 - Post-STFF CNN / MOC3 parity patch
+Copy cache_stff.py and run_moc3.py into existing post_stff_cnn_starter folder. Do not replace run.py or model.py.
+From that folder (PowerShell, with $py set to existing torch-gpu interpreter):
+& $py cache_stff.py --stage check
+Only if CACHE CHECK PASS:
+& $py cache_stff.py --stage full
+Only if CACHE FULL PASS:
+& $py run_moc3.py verify --data-root data/qp37_moc3 --manifest data/qp37_moc3/manifests/paris_full.csv --expected 30.216814925153326 --tol 0.0001 --out data/qp37_moc3/verify_paris.csv
+& $py run_moc3.py verify --data-root data/qp37_moc3 --manifest data/qp37_moc3/manifests/animals_full.csv --expected 35.201755614597744 --tol 0.0001 --out data/qp37_moc3/verify_animals.csv
+
+Cache uses exact historical model.parts(x), selects baseline s only, clips to [0,1] without rounding and saves float32 paired Y. Historical settings.json, frames.csv, checkpoint files, FARR v2 sources and YUV files must remain at their original paths. Hash checks and per-frame PSNR parity stop on mismatch. The check caches 3 frames per video; full resumes by validating existing pairs. Do not run concurrent cache jobs. Full cache pairs occupy ~5.61 GiB. Training/evaluation must use run_moc3.py rather than run.py to match historical pooled SSE metric. 32-frame manifests use uniform center selection (not first 32). No genuine STFF inference was tested in the assistant runtime: only mocked tile stitching and synthetic CPU metric/smoke tests.

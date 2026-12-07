@@ -1,0 +1,16 @@
+{
+  "steps": 10000,
+  "batch": 8,
+  "crop": 64,
+  "seed": 42,
+  "lr": 0.0001,
+  "mode": "random",
+  "train": "data\\qp37_moc3\\manifests\\full6\\train.csv",
+  "val": "data\\qp37_moc3\\manifests\\full6\\paris32.csv",
+  "probe": null,
+  "validation_selection": "Paris/val only, not Animals/probe",
+  "data_root": "data\\qp37_moc3",
+  "clip_eval": true,
+  "shave": 0,
+  "tile": 256
+}

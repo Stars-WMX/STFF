@@ -1,0 +1,7 @@
+Extract Here tai STFF-main/STFF-main. Khong ghi de source cu.
+Chay PowerShell tu post_stff_cnn_starter:
+& $py inventory_expand.py
+Chi doc ten file va kich thuoc; khong encode, khong inference, khong xoa du lieu.
+Gui dataset_inventory/candidates.csv, summary.txt, other_media.csv, unparsed_yuv.csv.
+paired_candidate chi la cap co ten/kich thuoc phu hop YUV420p8, can xac minh encoder va frame alignment truoc khi train.
+Khong dua video test vao train. Khong ghi de manifest Full6.

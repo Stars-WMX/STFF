@@ -1,0 +1,23 @@
+{
+  "ablation": "A1_no_Laplacian_zero_edge_map",
+  "checkpoint": "D:\\hoc tap\\Lab\\Project\\STFF-main\\STFF-main\\exp\\STFF_QP37_CVQE_Loss_7_600000.pth",
+  "data_root": "D:\\hoc tap\\Lab\\Project\\STFF-main",
+  "train": [
+    "waterfall_352x288_260.yuv",
+    "hallmonitor_352x288_300.yuv",
+    "videoSRC001_640x360_150.yuv",
+    "videoSRC009_640x360_150.yuv",
+    "11skateboarding-10_1920x1080_87.yuv"
+  ],
+  "validation": "paris_352x288_1065.yuv",
+  "steps": 300,
+  "clip": 3,
+  "crop": 64,
+  "lr": 0.0001,
+  "seed": 2026,
+  "val_every": 50,
+  "val_samples": 32,
+  "fullframe_samples": 32,
+  "output_root": "D:\\hoc tap\\Lab\\Project\\STFF-main\\STFF-main\\exp",
+  "warning": "Pilot 3-frame YUV training; not a full sequence benchmark"
+}

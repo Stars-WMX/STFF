@@ -23,3 +23,32 @@ env/
 # OS
 .DS_Store
 Thumbs.db 
+# Research exclusions
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.env.*
+*.pem
+credentials.json
+token.json
+*.pt
+*.pth
+*.ckpt
+*.npy
+*.npz
+*.yuv
+*.265
+*.mkv
+*.mp4
+*.tar
+*.tar.gz
+*.zip
+*.sqlite
+**/data/
+**/cache/
+cloud_runs/
+.vscode/
+.idea/

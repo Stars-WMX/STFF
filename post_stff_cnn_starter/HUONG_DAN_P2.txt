@@ -1,0 +1,12 @@
+P2 Halo-aware training, không thay đổi model.py, run.py, run_moc3.py hoặc cache.
+Giải nén ZIP tại STFF-main gốc (ZIP đã có post_stff_cnn_starter/).
+Chạy python run_halo.py smoke --device cuda.
+Train: sử dụng các tham số của run_moc3.py train, --crop 64 là vùng loss,
+đầu vào 70x70. Dùng --out mới. --val có thể là Paris full hoặc Paris32.
+Đánh giá checkpoint bằng run_moc3.py evaluate như trước (cùng kiến trúc).
+Tùy chọn --matched-control ở lệnh train: crop input 64x64, loss 64x64,
+chọn cùng vị trí ROI như P2. Dùng thư mục output khác. Đối chứng này giúp
+phân biệt tác dụng halo với dịch chuyển ROI tối đa 3px ở biên ảnh.
+Giữ nguyên Adam LR, seed, sampling video/frame, steps, loss MSE, metric MOC3.
+Không cần tạo cache, encode hoặc inference STFF_L lại. Paris là validation,
+không phải test độc lập. Không có resume training trong phiên bản này.

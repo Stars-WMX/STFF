@@ -1,0 +1,6 @@
+cloud_parity_20261201_054218_444193 | no verified D7 checkpoint (may be D6 parity)
+cloud_parity_20261201_063716_636096 | no verified D7 checkpoint (may be D6 parity)
+cloud_parity_20261201_063900_587095 | no verified D7 checkpoint (may be D6 parity)
+d7_0_overfit32_seed42 | latest: step_000400.pt | verified: 5
+d7_1_main32_10k_seed42 | latest: step_010000.pt | verified: 22
+d7_2_main64_10k_seed42 | latest: step_010000.pt | verified: 22
