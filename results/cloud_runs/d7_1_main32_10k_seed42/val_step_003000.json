@@ -1,0 +1,57 @@
+{
+  "LDVv2_valid_001": {
+    "n_frames": 64,
+    "baseline_psnr_y": 37.38256170092715,
+    "cnn_psnr_y": 37.380921765619895,
+    "delta_psnr_y": -0.0016399353072529266,
+    "positive_frames": 25,
+    "negative_frames": 39,
+    "mean_cnn_ms_frame": 42.934236765617584,
+    "mean_frame_psnr_baseline": 37.399596659180375,
+    "mean_frame_psnr_cnn": 37.39795154942892
+  },
+  "LDVv2_valid_010": {
+    "n_frames": 64,
+    "baseline_psnr_y": 36.467078511953126,
+    "cnn_psnr_y": 36.47434705176138,
+    "delta_psnr_y": 0.007268539808251262,
+    "positive_frames": 60,
+    "negative_frames": 4,
+    "mean_cnn_ms_frame": 37.8675714062382,
+    "mean_frame_psnr_baseline": 36.502171398603544,
+    "mean_frame_psnr_cnn": 36.509115217697996
+  },
+  "LDVv2_valid_014": {
+    "n_frames": 64,
+    "baseline_psnr_y": 31.824817357989566,
+    "cnn_psnr_y": 31.82713197999625,
+    "delta_psnr_y": 0.002314622006682754,
+    "positive_frames": 61,
+    "negative_frames": 3,
+    "mean_cnn_ms_frame": 38.28651040623754,
+    "mean_frame_psnr_baseline": 31.829539460750716,
+    "mean_frame_psnr_cnn": 31.831879223269333
+  },
+  "paris_352x288_1065": {
+    "n_frames": 1063,
+    "baseline_psnr_y": 30.21681483884486,
+    "cnn_psnr_y": 30.21250945714419,
+    "delta_psnr_y": -0.004305381700671518,
+    "positive_frames": 243,
+    "negative_frames": 820,
+    "mean_cnn_ms_frame": 9.24332873941631,
+    "mean_frame_psnr_baseline": 30.2275200247109,
+    "mean_frame_psnr_cnn": 30.223258110865466
+  },
+  "_all_frames": {
+    "n_frames": 1255,
+    "baseline_psnr_y": 31.73606783121082,
+    "cnn_psnr_y": 31.733465529556064,
+    "delta_psnr_y": -0.0026023016547576105,
+    "positive_frames": 389,
+    "negative_frames": 866,
+    "mean_cnn_ms_frame": 13.902239712348614,
+    "mean_frame_psnr_baseline": 30.994946189206296,
+    "mean_frame_psnr_cnn": 30.991725828872788
+  }
+}
