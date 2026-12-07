@@ -1,0 +1,20 @@
+{
+  "variant": "P2-halo",
+  "halo_train": 3,
+  "input_crop": 70,
+  "crop_sampling": "P1 origin RNG; clamp central ROI inside 3px frame boundary",
+  "steps": 10000,
+  "batch": 8,
+  "crop": 64,
+  "seed": 42,
+  "lr": 0.0001,
+  "mode": "random",
+  "train": "data\\qp37_moc3\\manifests\\full6\\train.csv",
+  "val": "data\\qp37_moc3\\manifests\\full6\\paris_full.csv",
+  "probe": null,
+  "validation_selection": "Paris/val only, not Animals/probe",
+  "data_root": "data\\qp37_moc3",
+  "clip_eval": true,
+  "shave": 0,
+  "tile": 256
+}

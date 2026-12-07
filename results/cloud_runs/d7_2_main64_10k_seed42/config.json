@@ -1,0 +1,25 @@
+{
+  "variant": "D7-deep-residual",
+  "mode": "main",
+  "channels": 64,
+  "halo": 10,
+  "crop": 64,
+  "batch": 8,
+  "lr": 0.0001,
+  "seed": 42,
+  "steps": 10000,
+  "save_every": 500,
+  "fixed_crops": 16,
+  "tile": 256,
+  "train_sha256": "b73629ae20313d31b3999987c3d885ba798e37622ffa862d99e7eb8fa821db02",
+  "val_sha256": "5e9c3a7077a078d0cd9f7701e182d80f3fc2934a421f72c5f3cfd3abdf0754c6",
+  "device_type": "cuda",
+  "code_sha256": {
+    "d7_train.py": "b7850f1e7a42b81adac269677d1fa278de23df414664c7e218ad2389f35d4fa0",
+    "d7_model.py": "b5fa10d63700892ce06c60dd60dcdf6fb2b5e84564d6f5f8b4d0f1af4d94b0c1",
+    "data.py": "9bd9f054caf85360044eb8a7072a7bc87be2d7a14de7c304a8b91261bd2abc48",
+    "run.py": "ebc88f0a7781304cc262de2ea47a2fe3404f9cb76a44fc1b326edac832ac746f",
+    "run_moc3.py": "3e66b65e7d3e6227d71b07dda6b3d27ecab9c0bb0397cf8e06d091c500117a88"
+  },
+  "protocol": "MOC3 clipped pooled SSE; shave=0; balanced video sampling; FP32 deterministic; Adam constant LR"
+}

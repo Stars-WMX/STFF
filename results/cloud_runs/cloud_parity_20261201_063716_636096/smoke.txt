@@ -1,0 +1,3 @@
+SMOKE PASS | params=1985 | identity exact | tiled=whole-image | synthetic MSE 0.00032400 -> 0.00000288
+This smoke test is NOT video quality evidence.
+P2 HALO PASS: nonzero residual full-frame vs interior ROI; gradient finite

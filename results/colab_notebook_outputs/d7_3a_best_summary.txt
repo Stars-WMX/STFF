@@ -1,0 +1,4 @@
+Latest: 10000 | Best: 1000
+Verified checkpoints: 22
+Training environment: {'torch': '2.14.1+cu130', 'cuda': '13.0', 'gpu': 'Tesla T4'}
+Best validation PSNR-Y: 31.73827858 dB

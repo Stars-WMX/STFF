@@ -1,0 +1,8 @@
+LDVv2 selected cache v1 -- run inside post_stff_cnn_starter.
+Requires original Full6 scripts/cache, historical FARR checkpoints, extracted LDVv2 MKVs and selection/verified_pairs.csv. Archives can remain on C:. No encoding.
+1. python cache_ldv.py --stage check
+2. Only after LDV CHECK PASS: python cache_ldv.py --stage full
+If interrupted, rerun --stage full. Complete pairs are checked and reused. Do not change inputs or source during the run. No concurrent runs. Temporary Y-only decoded video files are removed per sequence on normal exit; if abruptly killed, inspect only ldv_expand_v1/ldv_y_* before removing leftovers.
+3. Manifest data/qp37_moc3/ldv_expand_v1/manifests/train25.csv: 937 old frame pairs + 5120 selected tile pairs from 1280 LDV center frames. val4.csv: 1063 Paris + 192 LDV sampled whole frames. train15.csv is optional nested subset; ldv_val64.csv is LDV-only validation.
+Use existing run_halo.py with strict CUDA FP32 as P2. Keep model and optimizer unchanged for the dataset comparison. Baseline D0 should use the same validation manifest and precision; tile sampling is an additional confound relative to a full-frame training dataset.
+Check stage is a heuristic screen for temporal misalignment, not proof of exact content alignment or QP. Selected-tile parity compares the historical MOC3 tiled pipeline, not untiled full-frame STFF. CUDA testing on the actual PC remains necessary.

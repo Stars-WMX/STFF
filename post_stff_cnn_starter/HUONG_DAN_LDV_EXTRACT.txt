@@ -1,0 +1,5 @@
+Extract Here at the inner STFF-main repository. Existing files are not replaced.
+Run in post_stff_cnn_starter using the existing Python environment:
+  & $py prepare_ldv_extract.py --stage plan
+  & $py prepare_ldv_extract.py --stage extract
+Default: 20 train and 3 validation pairs, seed 42. Selection uses exact MKV filename stems and a reproducible sample from the lowest-cost pool (tile estimate); it does not measure scene diversity. Review LDVv2/selection/selected.csv before extraction. The script reads FFprobe metadata and counts decoded frames, but does not validate content alignment or QP. Send verified_pairs.csv and the original metadata files for the next cache integration step. No STFF inference or HEVC encoding is performed. The 4 original archives remain untouched.

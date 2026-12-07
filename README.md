@@ -1,57 +1,61 @@
-# *STFF: Spatio-Temporal and Frequency Fusion for Video Compression Artifact Removal*
+# STFF Residual Refinement (FARR)
 
+Ongoing academic research into CNN-based residual refinement and post-processing for compressed video restoration. This research branch extends the original STFF implementation; it is not an official STFF release. See [upstream README](README.upstream.md) and the original license.
 
-The *PyTorch* implementation for the [STFF: Spatio-Temporal and Frequency Fusion for
-Video Compression Artifact Removal] which will be accepted by [IEEE Transactions on Broadcasting].
+## Approach
 
+Compressed frames -> pretrained STFF_L -> restored Y frame S -> residual CNN R(S) -> S + R(S).
 
-## 1. Pre-request
+- FARR v1: feature/edge-guided residual correction and no-edge ablation.
+- FARR v2: adaptive gating and regional supervision, with fixed-gate and oracle comparisons.
+- Post-processing CNN: train on cached pairs of STFF-restored and ground-truth Y frames, keeping the backbone fixed.
+- D7: 10 convolutional layers, 32/64 feature channels (74,593/296,641 trainable parameters), halo-aware cropping, SHA-256-verified checkpoint/resume.
 
-### 1.1. Environment
-Suppose that you have installed CUDA 11.3, then:
+## Data and evaluation
+
+The saved Colab manifest check reports 25 training videos and 6,057 frame/tile rows (not 6,057 independent frames), with 1,255 validation frames across four videos. MFQEv2 and LDVv2 are used. Compression settings may differ across datasets. Results below are validation, not independent test results. The metric is pooled-SSE PSNR-Y.
+
+| Experiment | Best step | STFF baseline (dB) | CNN (dB) | Delta (dB) |
+|---|---:|---:|---:|---:|
+| D6 | 1000 | 31.73606783 | 31.73855263 | +0.00248480 |
+| D7.1 | 1000 | 31.73606783 | 31.73687969 | +0.00081185 |
+| D7.2 | 300 | 31.73606783 | 31.73660244 | +0.00053461 |
+| D7.3a | 1000 | 31.73606783 | 31.73827858 | +0.00221075 |
+
+![D7 validation curves](figures/d7_validation.png)
+
+These improvements are very small and do not establish consistent improvement or generalization. D6 and D7 differ in training conditions; comparisons are descriptive, not a pure capacity ablation.
+
+See [validation summary](results/validation_summary.csv), historical local runs and [original Colab evidence](results/cloud_runs/). D7.1, D7.2 and D7.3a each have validation logs through 10,000 training steps. The D7.3b notebook is included as an experiment setup, not a verified completed result. The five source files identified in the three D7 main-run configurations match the supplied source SHA-256 hashes.
+
+## Repository layout
+
+- `farc/`: FARR v1 research code.
+- `farr_v2/`: gating, regional supervision and evaluation.
+- `post_stff_cnn_starter/`: cached-data training, baseline post-CNN and D7 patch.
+- `notebooks/`: historical Colab notebooks (saved outputs retained; Colab metadata removed; D7 inventory/export cells removed in the curated notebook).
+- `exp/` and `post_stff_cnn_starter/runs/`: historical local metrics and configurations (no weights).
+- `results/`: original cloud CSV/JSON/logs and selected historical summaries, not newly executed results.
+
+## Running the code
+
+For a standalone synthetic smoke check of the post-processing CNN (no real data needed):
+
 ```bash
-conda create -n STFF python=3.8 -y  
-conda activate STFF
-
-conda install pytorch==1.12.0 torchvision==0.13.0 torchaudio==0.12.0 cudatoolkit=11.3 -c pytorch
-
-git clone --depth=1 https://github.com/Stars-WMX/STFF
-cd STFF
+cd post_stff_cnn_starter
+pip install -r requirements.txt
+python d7_train.py smoke --device cpu
 ```
 
-### 1.2. Dataset
+This command is documented by the original D7 patch; the curated snapshot has not been executed. Real-data training requires the original manifests, cached STFF/RAW pairs, and the appropriate environment. The historical notebook assumes a private Google Drive backup layout; it is evidence, not a one-click public demo. Some historical scripts/configurations contain workspace-specific paths; adapt these to your environment. Do not modify the source when trying to resume existing source-hash-verified checkpoints.
 
-Please check [here](https://github.com/ryanxingql/mfqev2.0/wiki/MFQEv2-Dataset).
+FARR v1/v2 and STFF cache generation additionally require the upstream STFF code, its dependencies, and compatible pretrained weights. The research folders are intended to sit at the upstream repository root (keep module names). See the historical module README files and D7_README.md. Do not use untrusted checkpoint files.
 
-### 1.3. Create LMDB
-We now generate LMDB to speed up IO during training.
-```bash
-CUDA_VISIBLE_DEVICES=0 python create_lmdb_MFQEV2.py
-```
+## Upstream attribution and release status
 
-## 2. Train
+Based on STFF: Spatio-Temporal and Frequency Fusion for Video Compression Artifact Removal, IEEE Transactions on Broadcasting (2025).
+Original implementation: https://github.com/Stars-WMX/STFF
 
-We utilize 8 NVIDIA GeForce RTX 3090 GPUs for training, please see script.sh for the specific training commands.
+The upstream license in the supplied archive is Apache-2.0. The research overlay does not replace upstream backbone source or weights. All third-party contributions remain subject to their original terms. Permission and licensing for the research additions and results must be confirmed by the researcher/group before public release. No new license is assigned here.
 
-## 3. Test         
-Pretrained models can be found here:
-- Google Drive: [https://drive.google.com/drive/folders/1Do7MUhSpTZuj4tHUeZroGr0bvJbPm-f0?usp=sharing](https://drive.google.com/drive/folders/1Do7MUhSpTZuj4tHUeZroGr0bvJbPm-f0?usp=sharing)
-
-We utilize 1 NVIDIA GeForce RTX 3090 GPU for testing:
-```bash
-python test.py
-```
-
-If you want to save the processed results, please run:
-```bash
-python test_save.py
-```
-The script will automatically save the processed outputs, including logs, model checkpoints, and visualizations if applicable.
-
-
-## Citation
-If you find this project is useful for your research, please cite:
-
-
-## Acknowledgements
-This work is based on [STDF-Pytoch](https://github.com/RyanXingQL/STDF-PyTorch) and [OVQE](https://github.com/pengliuhan/OVQE). Thank them for sharing the codes.
+Datasets, checkpoints, raw video, cache and original backup archives are intentionally excluded. Before publishing, review source ownership, historical paths, notebook outputs and configuration files for private information.

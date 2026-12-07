@@ -1,0 +1,7 @@
+Loaded checkpoint step 1000; params=1985
+MOC3 pooled-SSE | video | frames | baseline | CNN | delta dB
+LDVv2_valid_001                               64 37.38256170 37.37784804 -0.00471366
+LDVv2_valid_010                               64 36.46707851 36.46775590 +0.00067739
+LDVv2_valid_014                               64 31.82481736 31.82584292 +0.00102556
+paris_352x288_1065                          1063 30.21681484 30.22013534 +0.00332050
+_all_frames                                 1255 31.73606783 31.73855263 +0.00248480

@@ -1,0 +1,23 @@
+{
+  "cmd": "train",
+  "csv": "FARR_v2_pilot_paths.csv",
+  "base": "D:\\hoc tap\\Lab\\Project\\STFF-main\\STFF-main\\exp\\STFF_QP37_CVQE_Loss_7_600000.pth",
+  "a2": "D:\\hoc tap\\Lab\\Project\\STFF-main\\STFF-main\\exp\\farr_yuv_pilot_20261113_163633\\correction_step_0250.pth",
+  "out": "exp\\v2_20261120_130356\\smoke30",
+  "device": "cuda",
+  "frames": 2,
+  "fixed_m": 0.75,
+  "phase": "gate",
+  "steps": 30,
+  "every": 30,
+  "crop": 64,
+  "lr": 0.0001,
+  "seed": 2026,
+  "init": null,
+  "source_sha256": {
+    "base": "3115ce68778ab8bef07b6b6851d7139a18b9378df4c10adc8d503cf490166bfe",
+    "a2": "46874393e0743d27b8bd86f4152438df32bd97d4ec6b5ea5d09187343eb5b762"
+  },
+  "manifest_sha256": "32d45f893f77b0084026ef9eb99d7a20819aea66880ea014d8cec7afe8d34137",
+  "torch_version": "2.14.1+cu126"
+}
